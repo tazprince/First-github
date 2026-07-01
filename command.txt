@@ -1,7 +1,12 @@
-#One time each project to start git
+# One time each project to start git ->
 git init
+# Every time to add ->
 git add .
+# Every time you commit
 git commit -m "first commit"
+# Its a path 
 git branch -M main
+# Where i sent 
 git remote add origin https://github.com/tazprince/First-github.git
+#Finally pust into github main branch
 git push -u origin main
